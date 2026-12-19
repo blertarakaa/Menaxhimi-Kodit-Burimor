@@ -1,9 +1,22 @@
 #include <iostream>
+#include <vector>
+#include <string>
 using namespace std;
 
-int main() {
-    int zgjedhja;
+void shfaqStudentet(const vector<string>& studentet) {
+    if (studentet.empty()) {
+        cout << "Nuk ka studente te regjistruar." << endl;
+        return;
+    }
+    cout << "\n--- Lista e studenteve ---" << endl;
+    for (size_t i = 0; i < studentet.size(); i++) {
+        cout << i + 1 << ". " << studentet[i] << endl;
+    }
+}
 
+int main() {
+       int zgjedhja;
+    vector<string> studentet;
     do {
         cout << "\n===== SISTEMI I MENAXHIMIT TE STUDENTEVE =====" << endl;
         cout << "1. Regjistro student" << endl;
@@ -20,8 +33,8 @@ int main() {
                 cout << "Regjistrimi i studentit." << endl;
                 break;
             case 2:
-                cout << "Shfaqja e studenteve." << endl;
-                break;
+            shfaqStudentet(studentet);
+            break;
             case 3:
                 cout << "Kerko student." << endl;
                 break;
