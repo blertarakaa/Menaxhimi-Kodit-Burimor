@@ -1,7 +1,13 @@
 #include <iostream>
 using namespace std;
+#include "student.h"
+
 
 int main() {
+
+    Student studentet[100];
+int nr = 0;
+
     int zgjedhja;
 
     do {
@@ -17,16 +23,17 @@ int main() {
 
         switch (zgjedhja) {
             case 1:
-                cout << "Regjistrimi i studentit." << endl;
-                break;
+    regjistroStudentin(studentet, nr);
+    break;
+
             case 2:
-                cout << "Shfaqja e studenteve." << endl;
+                shfaqStudentet(studentet, nr);
                 break;
             case 3:
-                cout << "Kerko student." << endl;
+                kerkoStudentin(studentet, nr);
                 break;
             case 4:
-                cout << "Fshirja e studentit." << endl;
+                fshijStudentin(studentet, nr);
                 break;
             case 0:
                 cout << "Programi u mbyll." << endl;
